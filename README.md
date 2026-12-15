@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Hoàng Trung
+- Mã học viên: 2A202603826
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối cho trung tâm tiếng Anh
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh chi từ ngân sách nhân sự ca tối (đang trả 18.000.000đ/tháng cho 2 tư vấn viên) và thanh toán theo mức dùng 5.800đ cho mỗi cuộc hội thoại hoàn thành trên Zalo OA, fanpage (không tính phí 30% ca chuyển người).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí đủ 4 lớp chia cho 2.100 cuộc hoàn thành là 1.821đ/cuộc (giá sàn 3× là 5.462đ, trần nhân công 6.000đ), bán 5.800đ đạt biên lãi gộp 68,6% (55,2% sau chia 30% đối tác) và ngưỡng sống còn containment 54,9% thấp hơn eval hiện tại 70,0% tới 15,1 điểm %.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Nhúng 1 chạm trong CRM EduManager theo kênh Partner-led duy nhất tiếp cận 1.200 trung tâm (thoát vùng chết 468,5 USD/tháng, tránh 25.000.000đ CAC bán trực tiếp), đi kèm bằng chứng eval 70%, khóa tài liệu học phí chống bịa, DPA không huấn luyện trên dữ liệu phụ huynh và quyền tự xuất dữ liệu CSV/JSON.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (Track 1, đọc độc lập 2 phút không giải thích thêm)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (chỉ hỏi lại 2 câu làm rõ)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Giá bán 5.800đ/cuộc thì một trung tâm cỡ vừa trả tổng cộng bao nhiêu tiền mỗi tháng để so với lương 18 triệu của 2 tư vấn viên? | Bổ sung trực tiếp cụm `(12,18 triệu/tháng cho 2.100 cuộc)` ngay sau `Giá bán: 5.800 đ/cuộc` ở mục 2 và tách rõ tỷ lệ `70% tự xong` / `30% chuyển tuyến` ở mục 1. |
+| Ngân sách CAC 100,3 triệu cao gấp 4,0 lần chi phí sales 25 triệu, vậy vì sao không bán trực tiếp luôn mà lại chọn Partner-led chia 30% cho EduManager? | Thêm giải thích ngắn `(vùng chết 468,5 USD/tháng, tránh rủi ro sales; biên sau chia 30% còn 55,2%)` ngay tại dòng `Kênh 90 ngày` ở mục 3 để người đọc hiểu ngay lý do chọn kênh. |
